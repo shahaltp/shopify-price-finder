@@ -1,0 +1,14 @@
+{
+  "name": "shopify-price-finder",
+  "version": "0.1.0",
+  "description": "Type a product name or SKU, get its price. Works with any public Shopify store.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "price-finder": "cli.mjs" },
+  "scripts": {
+    "update": "node fetch.mjs",
+    "test": "node --test",
+    "start": "npx --yes serve site"
+  }
+}
