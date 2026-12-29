@@ -1,5 +1,7 @@
 # Shopify Price Finder
 
+**[Try it live](https://shahaltp.github.io/shopify-price-finder/)**
+
 Type a product name or SKU and see its price. Works with any Shopify store that has a public product list. No API key, no server, no dependencies.
 
 It was built for [SWA Diamonds](https://swadiamonds.com), which is the store in `config.json`.
